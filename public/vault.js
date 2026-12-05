@@ -1,4 +1,5 @@
-/* Enkripsi ujung-ke-ujung untuk data akun NEBULA.
+/* Sekarang hanya dipakai untuk MEMBUKA data lama yang dulu dikunci frasa sandi, dan untuk menggabung versi data.
+   Data baru tidak dienkripsi lagi. Format lama:
    Kunci data (DEK) acak 256-bit mengenkripsi seluruh data (AES-GCM).
    DEK dibungkus dua kali: dengan frasa sandi (PBKDF2) dan dengan kode pemulihan.
    Server hanya melihat bungkusan dan data terenkripsi. */
@@ -76,13 +77,15 @@ async function newRecovery(uid,w,pass){
 const seal=(uid,dek,obj)=>aesEnc(dek,te.encode(JSON.stringify(obj)),aad(uid,'data'));
 async function open(uid,dek,blob){ return JSON.parse(td.decode(await aesDec(dek,blob,aad(uid,'data')))); }
 
-/* Gabung dua versi data: item lokal menang bila id sama; item yang hanya ada di server ditambahkan.
+/* Gabung dua versi data: bila id sama, yang punya `upd` (waktu diubah) lebih baru menang, selain itu lokal menang;
+   item yang hanya ada di server ditambahkan.
    Batas: item yang dihapus di satu perangkat bisa muncul kembali. */
 function merge(remote,local){
   const R=remote||{}, L=local||{}, out=Object.assign({},L);
   ['tasks','tx','checks','goals'].forEach(k=>{
     const lo=Array.isArray(L[k])?L[k]:[], re=Array.isArray(R[k])?R[k]:[], ids=new Set(lo.map(x=>x&&x.id));
-    out[k]=lo.concat(re.filter(x=>x&&x.id!=null&&!ids.has(x.id)));
+    const byId=new Map(re.filter(x=>x&&x.id!=null).map(x=>[x.id,x]));
+    out[k]=lo.map(x=>{ const r=x&&byId.get(x.id); return r&&(r.upd||0)>(x.upd||0)?r:x; }).concat(re.filter(x=>x&&x.id!=null&&!ids.has(x.id)));
   });
   const lr=Array.isArray(L.refl)?L.refl:[], rr=Array.isArray(R.refl)?R.refl:[], ds=new Set(lr.map(x=>x&&x.date));
   out.refl=lr.concat(rr.filter(x=>x&&x.date&&!ds.has(x.date)));

@@ -4,10 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>NEBULA</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#FBFAF7">
 <link rel="icon" type="image/png" href="data:image/png;base64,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">
 <script src="config.js"></script>
 <script src="supabase.min.js"></script>
 <script src="vault.js"></script>
+<script src="journal.js"></script>
+<script src="zip.js"></script>
+<script src="curhat.js"></script>
+<script src="push.js"></script>
 <style>
 /* NEBULA: antarmuka tiga area (sidebar, konten, panel asisten). Satu tema terang, satu aksen (ungu redup). Font sistem, tanpa permintaan ke pihak ketiga. */
 :root{
@@ -382,7 +389,11 @@ details summary{cursor:pointer;font-weight:600;color:var(--accent-ink);margin-to
 .aibtn[aria-pressed=true]{background:var(--accent-tint);border-color:var(--accent);color:var(--accent-ink)}
 .btn.ghost.danger{color:var(--danger)}
 @media (max-width:859px){#showside{display:inline-grid}}
+tr.dayrow th{padding-top:16px;color:var(--ink);font-size:13px;border-bottom:1px solid var(--line2)}
+tr.dayrow th.num{color:var(--expense-ink)}
+td.rowact{white-space:nowrap;text-align:right}
 </style>
+<link rel="stylesheet" href="curhat.css">
 </head>
 <body>
 <div class="app" id="app">
@@ -428,26 +439,16 @@ details summary{cursor:pointer;font-weight:600;color:var(--accent-ink);margin-to
 <div id="keymodal" class="authmodal" hidden>
   <div class="authbox" role="dialog" aria-modal="true" aria-labelledby="key-title">
     <img class="authlogo" data-logo alt="" width="50" height="34">
-    <h2 id="key-title">Frasa sandi data</h2>
+    <h2 id="key-title">Buka data lama</h2>
     <p id="key-sub"></p>
     <form id="keyform" novalidate>
-      <div id="key-cur-wrap"><label for="key-cur">Frasa sandi saat ini</label><input id="key-cur" type="password" autocomplete="current-password" maxlength="200"></div>
       <div id="key-rk-wrap"><label for="key-rk">Kode pemulihan</label><input id="key-rk" type="text" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="60"></div>
-      <div id="key-pw-wrap"><label for="key-pw" id="key-pw-label">Frasa sandi data</label><input id="key-pw" type="password" autocomplete="new-password" maxlength="200"></div>
-      <div id="key-pw2-wrap"><label for="key-pw2">Ulangi frasa sandi</label><input id="key-pw2" type="password" autocomplete="new-password" maxlength="200"></div>
-      <p class="authhint" id="key-hint">Minimal 12 karakter. Pengelola tidak bisa memulihkannya.</p>
-      <label class="authcheck" id="key-rem-wrap"><input type="checkbox" id="key-rem" checked><span>Ingat di perangkat ini (dihapus saat keluar)</span></label>
-      <div class="authrow"><button type="submit" class="pri" id="key-submit">Lanjut</button></div>
+      <div id="key-pw-wrap"><label for="key-pw">Frasa sandi data (yang lama)</label><input id="key-pw" type="password" autocomplete="current-password" maxlength="200"></div>
+      <div class="authrow"><button type="submit" class="pri" id="key-submit">Buka</button></div>
       <button type="button" class="authlink" id="key-recover">Lupa frasa sandi? Pakai kode pemulihan</button>
+      <button type="button" class="authlink" id="key-fresh">Lupa dua-duanya: mulai tanpa data lama</button>
       <div class="authmsg" id="key-msg" role="status"></div>
     </form>
-    <div id="key-code-wrap" hidden>
-      <div class="keycode" id="key-code"></div>
-      <div class="authrow"><button type="button" id="key-copy">Salin</button><button type="button" id="key-dl">Unduh .txt</button></div>
-      <label class="authcheck"><input type="checkbox" id="key-saved"><span>Aku sudah menyimpan kode ini di tempat aman. Tanpa frasa sandi dan kode ini, datamu tidak bisa dibuka lagi.</span></label>
-      <div class="authrow"><button type="button" class="pri" id="key-done">Selesai</button></div>
-      <div class="authmsg" id="key-msg2" role="status"></div>
-    </div>
     <button type="button" class="authlink" id="key-skip">Nanti saja</button>
   </div>
 </div>
@@ -459,9 +460,9 @@ details summary{cursor:pointer;font-weight:600;color:var(--accent-ink);margin-to
       <button type="button" class="setbtn" id="set-export">Ekspor data (.json)</button>
       <button type="button" class="setbtn" id="set-import">Impor data</button>
       <input type="file" id="set-file" accept="application/json,.json" hidden>
+      <button type="button" class="setbtn" id="set-push">Notifikasi di HP</button>
       <button type="button" class="setbtn" id="set-wa">Pengingat WhatsApp</button>
-      <button type="button" class="setbtn" id="set-chpw">Ganti frasa sandi data</button>
-      <button type="button" class="setbtn" id="set-newrk">Buat kode pemulihan baru</button>
+      <button type="button" class="setbtn" id="set-arsip">Buka data lama yang terkunci</button>
       <button type="button" class="setbtn danger" id="set-del">Hapus akun dan data</button>
     </div>
     <div id="set-del-wrap" hidden>
@@ -473,6 +474,15 @@ details summary{cursor:pointer;font-weight:600;color:var(--accent-ink);margin-to
     <div class="authmsg" id="set-msg" role="status"></div>
     <p class="setlinks"><a href="privacy.html" target="_blank" rel="noopener">Kebijakan Privasi</a> · <a href="terms.html" target="_blank" rel="noopener">Ketentuan</a></p>
     <button type="button" class="authlink" id="set-close">Tutup</button>
+  </div>
+</div>
+<div id="pushmodal" class="authmodal" hidden>
+  <div class="authbox" role="dialog" aria-modal="true" aria-labelledby="push-title">
+    <h2 id="push-title">Notifikasi di HP</h2>
+    <div id="push-body"></div>
+    <div class="authmsg" id="push-msg" role="status"></div>
+    <p class="authhint">Teks notifikasi sengaja umum karena layar kunci bisa dibaca orang lain.</p>
+    <button type="button" class="authlink" id="push-close">Tutup</button>
   </div>
 </div>
 <div id="wamodal" class="authmodal" hidden>
@@ -521,6 +531,20 @@ details summary{cursor:pointer;font-weight:600;color:var(--accent-ink);margin-to
     </form>
   </div>
 </div>
+<div id="txmodal" class="authmodal" hidden>
+  <div class="authbox" role="dialog" aria-modal="true" aria-labelledby="te-title">
+    <h2 id="te-title">Ubah transaksi</h2>
+    <form data-form="txedit" novalidate>
+      <label for="te-type">Jenis</label><select id="te-type"><option value="out">Pengeluaran</option><option value="in">Pemasukan</option></select>
+      <label for="te-amount">Nominal (Rp)</label><input type="text" id="te-amount" inputmode="numeric" autocomplete="off">
+      <label for="te-cat">Kategori</label><select id="te-cat"></select>
+      <label for="te-date">Tanggal</label><input type="date" id="te-date">
+      <label for="te-note">Catatan (opsional)</label><input type="text" id="te-note" maxlength="80">
+      <div class="authrow"><button type="button" data-act="te-close">Batal</button><button type="submit" class="pri">Simpan</button></div>
+      <p class="msgline err" id="te-msg" role="status"></p>
+    </form>
+  </div>
+</div>
 <div id="tip" role="tooltip"></div>
 <div id="toast" class="toast" role="status"></div>
 
@@ -549,7 +573,7 @@ const rp = n => (n<0?'-':'')+'Rp'+Math.round(Math.abs(n)).toLocaleString('id-ID'
 const shortRp = v => v>=1e6 ? (Math.round(v/1e5)/10).toString().replace('.',',')+' jt' : v>=1e3 ? Math.round(v/1e3)+' rb' : String(Math.round(v));
 const niceMax = v => { if(v<=0) return 1000; const e=Math.pow(10,Math.floor(Math.log10(v))); const f=v/e; const m=f<=1?1:f<=2?2:f<=5?5:10; return m*e; };
 
-const EXP_CATS = ['Makan & minum','Transport','Tempat tinggal','Kuliah & buku','Hiburan','Kesehatan & olahraga','Lainnya'];
+const EXP_CATS = ['Makan & minum','Jajan','Transport','Tempat tinggal','Kuliah & buku','Hiburan','Kesehatan & olahraga','Lainnya'];
 const INC_CATS = ['Kiriman orang tua','Beasiswa','Kerja paruh waktu','Lainnya'];
 
 function summarize(tx,key){
@@ -644,7 +668,7 @@ function seed(){
     [5,'out','Makan & minum',185000,'Belanja mingguan'],[8,'out','Kuliah & buku',120000,'Fotokopi dan cetak'],
     [10,'out','Transport',75000,'Isi bensin'],[12,'in','Kerja paruh waktu',550000,'Asisten dosen'],
     [14,'out','Makan & minum',210000,'Makan bareng teman'],[17,'out','Hiburan',90000,'Nonton'],
-    [19,'out','Kesehatan & olahraga',60000,'Futsal'],[21,'out','Makan & minum',160000,'Belanja mingguan'],
+    [19,'out','Kesehatan & olahraga',60000,'Futsal'],[20,'out','Jajan',35000,'Es kopi dan cilok'],[21,'out','Makan & minum',160000,'Belanja mingguan'],
     [24,'out','Transport',70000,'Ojek online'],[27,'out','Kuliah & buku',250000,'Buku referensi']
   ];
   const f=[1,0.9,1.1,1.05,0.95,1.0], tx=[];
@@ -688,18 +712,32 @@ try{ const raw=localStorage.getItem(LS); if(raw) S=normalize(JSON.parse(raw)); }
 if(!S) S=blank();
 function serial(){ return Object.assign({},S,{checks:S.checks.filter(c=>c.title.trim())}); }
 function saveLocal(){ try{ localStorage.setItem(LS,JSON.stringify(serial())); }catch(e){} }
+/* Penanda "ada perubahan yang belum sampai ke akun", bertahan walau halaman dimuat ulang. */
+const LSD='nebula-dirty';
+const isDirty=()=>{ try{ return localStorage.getItem(LSD)==='1'; }catch(e){ return false; } };
+const setDirty=v=>{ try{ if(v) localStorage.setItem(LSD,'1'); else localStorage.removeItem(LSD); }catch(e){} };
+let rev=0, dropKey=null;
 let saveTimer=null, saving=false, pending=false;
 async function flush(){
   if(!ref) return;
   if(saving){ pending=true; return; }
   saving=true;
-  try{ await ref.set(JSON.parse(JSON.stringify(serial()))); setStatus('db'); }catch(e){ setStatus('local'); }
+  const at=rev;
+  try{
+    await ref.set(JSON.parse(JSON.stringify(serial())));
+    if(at===rev) setDirty(false);
+    if(dropKey&&V){ V.kdel(dropKey); dropKey=null; }
+    setStatus('db');
+  }catch(e){
+    setStatus('local');
+    if(e&&e.code==='23514') toast('Database masih memakai aturan lama. Jalankan supabase/schema.sql yang baru di Supabase.');
+  }
   saving=false;
   if(pending){ pending=false; flush(); }
 }
-function save(){ touched=true; saveLocal(); if(ref){ clearTimeout(saveTimer); saveTimer=setTimeout(flush,700); } waSyncSoon(); }
+function save(){ touched=true; rev++; setDirty(true); saveLocal(); if(ref){ clearTimeout(saveTimer); saveTimer=setTimeout(flush,700); } waSyncSoon(); }
 function setStatus(m){ storeMode=m; const el=document.getElementById('store'); if(el) el.textContent=statusText(); }
-function statusText(){ return storeMode==='db'?'Tersimpan terenkripsi di akunmu.':storeMode==='locked'?'Data akun terkunci. Buka kunci untuk memuat.':storeMode==='local'?(sb?(session?'Tersimpan di browser ini. Belum tersambung ke akun.':'Tersimpan di browser ini. Masuk untuk simpan ke akun.'):'Tersimpan di browser ini.'):'Memuat penyimpanan...'; }
+function statusText(){ return storeMode==='db'?'Tersimpan di akunmu.':storeMode==='locked'?'Data lama masih terkunci. Buka sekali untuk memuat.':storeMode==='local'?(sb?(session?'Tersimpan di browser ini. Belum tersambung ke akun.':'Tersimpan di browser ini. Masuk untuk simpan ke akun.'):'Tersimpan di browser ini.'):'Memuat penyimpanan...'; }
 const withTimeout=(p,ms)=>Promise.race([p,new Promise(r=>setTimeout(()=>r(null),ms))]);
 const CFG=window.NEBULA_CONFIG||{};
 let sb=null, session=null;
@@ -709,25 +747,23 @@ if(CFG.SUPABASE_URL&&CFG.SUPABASE_ANON_KEY&&window.supabase&&window.supabase.cre
 const uidOf=s=>s&&s.user?s.user.id:null;
 const V=window.NebulaVault;
 const LSO='focusos-owner';
-const CONSENT_V='2026-11-23';
+const CONSENT_V='2026-12-05';
 const CAPTCHA=String(CFG.CAPTCHA_SITE_KEY||'');
 const WA_NUMBER=String(CFG.WA_NUMBER||'').replace(/\D/g,'');
-let dek=null, envW=null, remoteVer=null, keyState='none', keyEnv=null, legacy=null, keyCtx=null;
+let remoteVer=null, keyState='none', keyEnv=null, archive=null;
+const J=window.NebulaJournal;
 const ownerSet=u=>{ try{ localStorage.setItem(LSO,u); }catch(e){} };
 let consentSent=false;
 
-function goReady(u){ keyState='ready'; ref={ set:d=>pushState(u,d,3) }; setStatus('db'); renderAcct(); render(); if(touched) flush(); waBoot(); }
-function applyRemote(plain){
-  const merged=touched;
-  S=merged?V.merge(plain,S):normalize(plain); saveLocal();
-  if(merged) toast('Data akunmu dimuat dan digabung dengan perubahanmu.');
+function goReady(u,push){
+  keyState='ready'; ref={ set:d=>pushState(u,d,3) }; setStatus('db'); renderAcct(); render();
+  if(push){ touched=true; setDirty(true); flush(); }
+  waBoot();
 }
-/* Simpan terenkripsi dengan cek versi: bila perangkat lain sudah menulis lebih baru, gabungkan dulu. */
+/* Disimpan apa adanya (tanpa frasa sandi). Akses dibatasi per akun oleh aturan RLS di database. */
 async function pushState(u,d,tries){
-  if(!dek||!envW) throw new Error('locked');
-  const blob=await V.seal(u,dek,d);
-  const env={e:2,w:envW,i:blob.i,c:blob.c};
-  if(JSON.stringify(env).length>1900000){ toast('Data terlalu besar untuk disimpan di akun. Ekspor lalu kurangi data.'); throw new Error('too-big'); }
+  const env=Object.assign({},d,{v:1}); if(archive) env.arsip=archive;
+  if(new Blob([JSON.stringify(env)]).size>4500000){ toast('Data terlalu besar untuk disimpan di akun. Ekspor lalu kurangi data.'); throw new Error('too-big'); }
   const ts=new Date().toISOString();
   let ok=false;
   if(remoteVer){
@@ -744,53 +780,82 @@ async function pushState(u,d,tries){
   const g=await sb.from('user_data').select('data,updated_at').eq('user_id',u).maybeSingle();
   if(g.error||!g.data) throw (g.error||new Error('gone'));
   const rd=g.data.data;
-  if(rd&&rd.e===2){ envW=rd.w; S=V.merge(await V.open(u,dek,rd),S); }
-  else if(rd&&Array.isArray(rd.tx)) S=V.merge(normalize(rd),S);
+  if(!rd||!Array.isArray(rd.tx)) throw new Error('muat-ulang');
+  if(rd.arsip) archive=rd.arsip;
+  S=V.merge(normalize(rd),S);
   remoteVer=g.data.updated_at; saveLocal(); render();
   toast('Digabung dengan perubahan dari perangkat lain.');
   return pushState(u,JSON.parse(JSON.stringify(serial())),tries-1);
 }
 
+const stashKey=u=>'nebula-stash-'+u;
+/* Pakai data dari akun, tanpa membuang perubahan lokal yang belum terkirim. */
+function adopt(u,plain,push){
+  const keep=(touched||isDirty())&&!S.demo;
+  let stash=null; try{ stash=JSON.parse(localStorage.getItem(stashKey(u))||'null'); localStorage.removeItem(stashKey(u)); }catch(e){}
+  if(plain){
+    if(keep){ S=V.merge(plain,S); toast('Data akunmu dimuat dan digabung dengan perubahanmu.'); }
+    else S=normalize(plain);
+  } else if(S.demo) S=blank();
+  if(stash) S=V.merge(S,normalize(stash));
+  saveLocal();
+  goReady(u,push||keep||!!stash||!plain);
+}
+
 async function loadCloud(){
   const u=uidOf(session); if(!sb||!u||!V) return;
   // Data lokal milik akun lain tidak boleh ikut terunggah ke akun ini.
-  try{ const lo=localStorage.getItem(LSO); if(lo&&lo!==u){ S=blank(); localStorage.removeItem(LS); touched=false; } }catch(e){}
-  ref=null; dek=null; envW=null; keyEnv=null; legacy=null; keyState='none';
+  try{
+    const lo=localStorage.getItem(LSO);
+    if(lo&&lo!==u){
+      if(isDirty()) localStorage.setItem(stashKey(lo),JSON.stringify(serial()));
+      S=blank(); localStorage.removeItem(LS); touched=false; setDirty(false);
+    }
+  }catch(e){}
+  ref=null; keyEnv=null; archive=null; keyState='none';
   try{
     const res=await withTimeout(sb.from('user_data').select('data,updated_at').eq('user_id',u).maybeSingle(),10000);
     if(!res||res.error){ setStatus('local'); renderAcct(); return; }
     remoteVer=res.data?res.data.updated_at:null;
     const d=res.data&&res.data.data;
     ownerSet(u);
-    if(d&&d.e===2){
-      envW=d.w; keyEnv=d;
+    if(d&&d.e===2){   // data dari versi lama yang masih memakai frasa sandi: buka sekali saja
+      keyEnv=d;
       const k=await V.kget(u);
       if(k){
-        try{ const plain=await V.open(u,k,d); dek=k; applyRemote(plain); goReady(u); return; }
+        try{ const plain=await V.open(u,k,d); dropKey=u; adopt(u,plain,true); toast('Data lama dibuka. Mulai sekarang tidak perlu frasa sandi.'); return; }
         catch(e){ await V.kdel(u); }
       }
       keyState='locked'; setStatus('locked'); renderAcct(); openKey('unlock'); return;
     }
-    if(d&&Array.isArray(d.tx)&&Array.isArray(d.tasks)) legacy=normalize(d);
-    keyState='setup'; setStatus('local'); renderAcct(); openKey('setup');
+    if(d&&d.arsip) archive=d.arsip;
+    adopt(u,d&&Array.isArray(d.tx)?normalize(d):null,false);
   }catch(e){ ref=null; setStatus('local'); }
 }
 
 async function initDb(){
-  if(!sb){ setStatus('local'); renderAcct(); return; }
+  if(!sb){ await startJournal(); setStatus('local'); renderAcct(); render(); return; }
   try{ const r=await withTimeout(sb.auth.getSession(),8000); session=r&&r.data?r.data.session:null; }catch(e){ session=null; }
+  await startJournal();
   renderAcct(); render();
   sb.auth.onAuthStateChange((ev,s)=>{
     const prev=uidOf(session); session=s; const now=uidOf(s);
     renderAcct();
     if(ev==='PASSWORD_RECOVERY'){ setTimeout(()=>openAuth('recovery'),0); return; }
     if(ev==='SIGNED_OUT'){
-      clearTimeout(saveTimer); ref=null; S=blank(); touched=false;
-      dek=null; envW=null; keyEnv=null; legacy=null; keyCtx=null; keyState='none'; remoteVer=null;
+      clearTimeout(saveTimer); ref=null;
+      // Perubahan yang belum terkirim disisihkan untuk akun itu, bukan dibuang.
+      if(prev&&isDirty()&&!S.demo){ try{ localStorage.setItem(stashKey(prev),JSON.stringify(serial())); }catch(e){} }
+      S=blank(); touched=false; setDirty(false);
+      keyEnv=null; archive=null; keyState='none'; remoteVer=null; dropKey=null;
+      ui.chat.length=1; ui.rfAi=null; ui.plan=null;
       if(prev&&V) V.kdel(prev);
+      if(prev) J.signOut(prev).then(()=>render());
+      NebulaPush.forget();
       try{ localStorage.removeItem(LS); localStorage.removeItem(LSO); }catch(e){}
       closeKey(); closeSet(); waReset(); setStatus('local'); renderAcct(); render(); return;
     }
+    if(now&&now!==prev) J.setOwner(now).then(()=>render());
     if(now!==prev) render();
     if(now&&now!==prev) setTimeout(loadCloud,0);
     if(s&&s.user&&now&&!consentSent&&consentOK()&&!(s.user.user_metadata&&s.user.user_metadata.consent_v===CONSENT_V)){
@@ -798,8 +863,15 @@ async function initDb(){
       try{ Promise.resolve(sb.auth.updateUser({data:{consent_v:CONSENT_V,consent_at:new Date().toISOString()}})).catch(()=>{}); }catch(e){}
     }
   });
+  NebulaPush.init({sb:()=>sb,uid:()=>uidOf(session)||'',token:()=>session&&session.access_token||'',esc:esc,closeMenu:closeSet});
   if(session) await loadCloud(); else setStatus('local');
+  NebulaPush.refresh();
 }
+async function startJournal(){
+  try{ await J.init(sb); await J.setOwner(uidOf(session)||''); }catch(e){}
+}
+window.addEventListener('online',()=>{ if(!session) return; if(!ref&&keyState!=='locked') loadCloud(); else if(isDirty()) flush(); J.sync(); });
+document.addEventListener('visibilitychange',()=>{ if(document.visibilityState==='visible'&&session){ J.sync(); if(ref&&isDirty()) flush(); } });
 
 /* ---------- Akun & login ---------- */
 const $a=id=>document.getElementById(id);
@@ -810,7 +882,7 @@ function renderAcct(){
   el.hidden=false;
   const data='<button type="button" class="acct-btn ghost" id="set-open">Data</button>';
   if(!session){ el.innerHTML='<button type="button" class="acct-btn" id="auth-open">Masuk / Daftar</button>'+data; return; }
-  const key=keyState==='locked'?'<button type="button" class="acct-btn" id="key-open">Buka kunci</button>':keyState==='setup'?'<button type="button" class="acct-btn" id="key-open">Aktifkan simpan</button>':'';
+  const key=keyState==='locked'?'<button type="button" class="acct-btn" id="key-open">Buka data lama</button>':'';
   const em=(session.user&&session.user.email)||''; el.innerHTML='<div class="who"><span class="av" aria-hidden="true">'+esc((em[0]||'?').toUpperCase())+'</span><span class="acct-mail">'+esc(em)+'</span></div>'+key+data+'<button type="button" class="acct-btn ghost" id="auth-out">Keluar</button>';
 }
 function authMsg(t,ok){ const m=$a('auth-msg'); m.textContent=t||''; m.classList.toggle('ok',!!ok); }
@@ -858,7 +930,10 @@ document.addEventListener('click',async e=>{
   else if(t.id==='auth-close') closeAuth();
   else if(t.id==='authmodal'&&authMode!=='recovery') closeAuth();
   else if(t.id==='auth-out'&&sb){
-    try{ if(ref){ clearTimeout(saveTimer); await flush(); } }catch(err){}
+    try{ if(ref){ clearTimeout(saveTimer); await flush(); } await J.sync(); }catch(err){}
+    let pend=0; try{ pend=await J.pending(); }catch(err){}
+    if((pend||(isDirty()&&!S.demo))&&!window.confirm('Ada perubahan yang belum sampai ke akun. Perubahan itu tetap disimpan di browser ini dan dikirim saat kamu masuk lagi. Tetap keluar?')) return;
+    await NebulaPush.forget();
     await sb.auth.signOut();
     toast('Kamu sudah keluar.');
   }
@@ -916,68 +991,44 @@ $a('authform').addEventListener('submit',async e=>{
 
 /* ---------- Kunci data & pengaturan ---------- */
 const KM={
-  setup:{t:'Buat frasa sandi data',s:'Datamu dienkripsi di browser sebelum disimpan. Pengelola tidak bisa membacanya, dan tidak bisa memulihkan frasa ini.',show:['pw','pw2','rem','hint'],btn:'Buat',skip:'Nanti saja',pwl:'Frasa sandi data'},
-  unlock:{t:'Buka data akun',s:'Masukkan frasa sandi data.',show:['pw','rem','rec'],btn:'Buka',skip:'Nanti saja',pwl:'Frasa sandi data'},
-  recover:{t:'Pulihkan akses',s:'Masukkan kode pemulihan dan buat frasa sandi baru.',show:['rk','pw','pw2','rem','hint'],btn:'Pulihkan',skip:'Batal',pwl:'Frasa sandi baru'},
-  change:{t:'Ganti frasa sandi',s:'Data tetap terbuka dengan kode pemulihan yang sama.',show:['cur','pw','pw2','hint'],btn:'Ganti',skip:'Batal',pwl:'Frasa sandi baru'},
-  newrk:{t:'Kode pemulihan baru',s:'Kode pemulihan lama berhenti berlaku.',show:['cur'],btn:'Buat kode',skip:'Batal'}
+  unlock:{t:'Buka data lama (sekali saja)',s:'Data ini disimpan oleh versi lama dengan frasa sandi. Setelah dibuka, frasa sandi tidak diperlukan lagi.',show:['pw','rec','fresh']},
+  recover:{t:'Pakai kode pemulihan',s:'Masukkan kode pemulihan dari versi lama.',show:['rk']}
 };
-let keyMode='setup';
-const keyMsg=(t,ok)=>{ ['key-msg','key-msg2'].forEach(i=>{ const m=$a(i); m.textContent=t||''; m.classList.toggle('ok',!!ok); }); };
+let keyMode='unlock', freshArmed=false;
+const keyMsg=(t,ok)=>{ const m=$a('key-msg'); m.textContent=t||''; m.classList.toggle('ok',!!ok); };
 function openKey(mode){
-  keyMode=mode; const c=KM[mode], on=k=>c.show.indexOf(k)>=0;
-  $a('key-title').textContent=c.t; $a('key-sub').textContent=c.s; $a('key-pw-label').textContent=c.pwl||'Frasa sandi data';
-  $a('key-submit').textContent=c.btn; $a('key-skip').textContent=c.skip;
-  $a('key-cur-wrap').hidden=!on('cur'); $a('key-rk-wrap').hidden=!on('rk'); $a('key-pw-wrap').hidden=!on('pw'); $a('key-pw2-wrap').hidden=!on('pw2');
-  $a('key-hint').hidden=!on('hint'); $a('key-rem-wrap').hidden=!on('rem'); $a('key-recover').hidden=!on('rec');
-  $a('key-pw').autocomplete=mode==='unlock'?'current-password':'new-password';
-  ['key-cur','key-rk','key-pw','key-pw2'].forEach(i=>{ $a(i).value=''; });
-  $a('key-code-wrap').hidden=true; $a('keyform').hidden=false; $a('key-saved').checked=false; keyMsg('');
+  keyMode=KM[mode]?mode:'unlock'; const c=KM[keyMode], on=k=>c.show.indexOf(k)>=0;
+  $a('key-title').textContent=c.t; $a('key-sub').textContent=c.s;
+  $a('key-rk-wrap').hidden=!on('rk'); $a('key-pw-wrap').hidden=!on('pw'); $a('key-recover').hidden=!on('rec');
+  $a('key-fresh').hidden=!on('fresh')||keyState!=='locked';
+  ['key-rk','key-pw'].forEach(i=>{ $a(i).value=''; });
+  freshArmed=false; $a('key-fresh').textContent='Lupa dua-duanya: mulai tanpa data lama'; keyMsg('');
   $a('keymodal').hidden=false;
-  setTimeout(()=>{ const f=$a(on('cur')?'key-cur':on('rk')?'key-rk':'key-pw'); if(f) f.focus(); },0);
+  setTimeout(()=>{ const f=$a(on('rk')?'key-rk':'key-pw'); if(f) f.focus(); },0);
 }
-function closeKey(){ $a('keymodal').hidden=true; keyMsg(''); keyCtx=null; ['key-cur','key-rk','key-pw','key-pw2'].forEach(i=>{ $a(i).value=''; }); }
-function showCode(code){
-  $a('keyform').hidden=true; $a('key-code-wrap').hidden=false; $a('key-code').textContent=code;
-  $a('key-skip').textContent='Batal'; $a('key-title').textContent='Simpan kode pemulihan';
-  $a('key-sub').textContent='Kode ini satu-satunya cara membuka datamu bila frasa sandi lupa. Pengelola tidak punya salinannya.'; keyMsg('');
-}
-const passErr=(pw,pw2)=>pw.length<12?'Frasa sandi minimal 12 karakter.':pw!==pw2?'Dua isian frasa sandi tidak sama.':'';
-function keyBusy(b){ ['key-submit','key-recover','key-skip','key-done','key-copy','key-dl'].forEach(i=>{ const el=$a(i); if(el) el.disabled=b; }); }
+function closeKey(){ $a('keymodal').hidden=true; keyMsg(''); ['key-rk','key-pw'].forEach(i=>{ $a(i).value=''; }); }
+function keyBusy(b){ ['key-submit','key-recover','key-skip','key-fresh'].forEach(i=>{ const el=$a(i); if(el) el.disabled=b; }); }
 const snap=()=>JSON.parse(JSON.stringify(serial()));
+function opened(u,plain){
+  closeKey();
+  if(keyState==='locked'){ dropKey=u; adopt(u,plain,true); }
+  else { S=V.merge(plain,S); archive=null; save(); render(); }   // membuka arsip yang disimpan
+  keyEnv=null; toast('Data lama terbuka. Tidak perlu frasa sandi lagi.');
+}
 
 $a('keyform').addEventListener('submit',async e=>{
-  e.preventDefault(); if(!V||!session) return;
-  const u=uidOf(session), pw=$a('key-pw').value, pw2=$a('key-pw2').value, cur=$a('key-cur').value, rk=$a('key-rk').value, rem=$a('key-rem').checked;
-  keyBusy(true); keyMsg('');
+  e.preventDefault(); if(!V||!session||!keyEnv) return;
+  const u=uidOf(session);
+  keyBusy(true); keyMsg('Membuka...',true);
   try{
-    if(keyMode==='setup'){
-      const m=passErr(pw,pw2); if(m){ keyMsg(m); return; }
-      const k=await V.create(u,pw);
-      keyCtx={kind:'setup',dek:k.dek,w:k.w,remember:rem}; showCode(k.recovery);
-    } else if(keyMode==='unlock'){
-      let k; try{ k=await V.unlockPw(u,keyEnv.w,pw); }catch(err){ keyMsg('Frasa sandi salah.'); return; }
-      let plain; try{ plain=await V.open(u,k,keyEnv); }catch(err){ keyMsg('Data akun tidak bisa dibuka. Coba kode pemulihan.'); return; }
-      dek=k; envW=keyEnv.w; if(rem) await V.kset(u,k);
-      applyRemote(plain); closeKey(); goReady(u); toast('Data akun terbuka.');
-    } else if(keyMode==='recover'){
-      const m=passErr(pw,pw2); if(m){ keyMsg(m); return; }
-      let r; try{ r=await V.recover(u,keyEnv.w,rk,pw); }catch(err){ keyMsg('Kode pemulihan salah.'); return; }
-      let plain; try{ plain=await V.open(u,r.dek,keyEnv); }catch(err){ keyMsg('Data akun tidak bisa dibuka dengan kode ini.'); return; }
-      dek=r.dek; envW=r.w; applyRemote(plain);
-      try{ await pushState(u,snap(),3); }catch(err){ dek=null; envW=keyEnv.w; keyMsg('Gagal menyimpan frasa sandi baru. Coba lagi.'); return; }
-      if(rem) await V.kset(u,r.dek);
-      closeKey(); goReady(u); toast('Frasa sandi baru aktif.');
-    } else if(keyMode==='change'){
-      const m=passErr(pw,pw2); if(m){ keyMsg(m); return; }
-      let w2; try{ w2=await V.changePass(u,envW,cur,pw); }catch(err){ keyMsg('Frasa sandi saat ini salah.'); return; }
-      const old=envW; envW=w2;
-      try{ await pushState(u,snap(),3); }catch(err){ envW=old; keyMsg('Gagal menyimpan. Coba lagi.'); return; }
-      closeKey(); toast('Frasa sandi diganti.');
-    } else if(keyMode==='newrk'){
-      let r; try{ r=await V.newRecovery(u,envW,cur); }catch(err){ keyMsg('Frasa sandi saat ini salah.'); return; }
-      keyCtx={kind:'newrk',w:r.w}; showCode(r.recovery);
+    let dek;
+    if(keyMode==='unlock'){
+      try{ dek=await V.unlockPw(u,keyEnv.w,$a('key-pw').value); }catch(err){ keyMsg('Frasa sandi salah.'); return; }
+    } else {
+      try{ dek=(await V.recover(u,keyEnv.w,$a('key-rk').value,V.normRecovery($a('key-rk').value))).dek; }catch(err){ keyMsg('Kode pemulihan salah.'); return; }
     }
+    let plain; try{ plain=await V.open(u,dek,keyEnv); }catch(err){ keyMsg('Data tidak bisa dibuka.'); return; }
+    opened(u,plain);
   }catch(err){ keyMsg('Gagal. Coba lagi.'); }
   finally{ keyBusy(false); }
 });
@@ -990,8 +1041,8 @@ let pendingImport=null;
 const setMsg=(t,ok)=>{ const m=$a('set-msg'); m.textContent=t||''; m.classList.toggle('ok',!!ok); };
 function openSet(){
   const ready=keyState==='ready';
-  $a('set-info').textContent=session?(ready?'Datamu dienkripsi di browser sebelum disimpan di akun.':'Data belum tersimpan di akun. Buka kunci data dulu.'):'Data tersimpan di browser ini.';
-  $a('set-chpw').hidden=!ready; $a('set-newrk').hidden=!ready; $a('set-del').hidden=!session; $a('set-wa').hidden=!(WA_NUMBER&&ready);
+  $a('set-info').textContent=session?(ready?'Data tersimpan di akunmu. Cerita di Ruang Curhat dicadangkan lewat tombol di halaman Curhat.':'Data belum tersambung ke akun.'):'Data tersimpan di browser ini.';
+  $a('set-arsip').hidden=!(ready&&archive); $a('set-del').hidden=!session; $a('set-push').hidden=!sb; $a('set-wa').hidden=!(WA_NUMBER&&ready);
   $a('set-del-wrap').hidden=true; $a('set-import-go').hidden=true; $a('set-del-in').value=''; pendingImport=null; setMsg('');
   $a('setmodal').hidden=false;
 }
@@ -1008,26 +1059,12 @@ function cleanImport(o){
 document.addEventListener('click',async e=>{
   const t=e.target; if(!t||!t.id) return;
   const id=t.id;
-  if(id==='key-open') openKey(keyState==='locked'?'unlock':'setup');
+  if(id==='key-open') openKey('unlock');
   else if(id==='key-skip') closeKey();
   else if(id==='key-recover') openKey('recover');
-  else if(id==='key-copy'){ try{ await navigator.clipboard.writeText($a('key-code').textContent); keyMsg('Tersalin.',true); }catch(err){ keyMsg('Salin manual dari kotak di atas.'); } }
-  else if(id==='key-dl') downloadText('nebula-kode-pemulihan.txt','NEBULA - kode pemulihan data\n\n'+$a('key-code').textContent+'\n\nSimpan di tempat aman. Tanpa frasa sandi dan kode ini, data tidak bisa dibuka lagi.\n');
-  else if(id==='key-done'&&keyCtx){
-    if(!$a('key-saved').checked){ keyMsg('Centang dulu setelah kode tersimpan.'); return; }
-    const u=uidOf(session); keyBusy(true);
-    try{
-      if(keyCtx.kind==='setup'){
-        dek=keyCtx.dek; envW=keyCtx.w; if(legacy){ S=legacy; saveLocal(); }
-        try{ await pushState(u,snap(),3); }catch(err){ dek=null; envW=null; keyMsg('Gagal menyimpan ke akun. Muat ulang halaman lalu coba lagi.'); return; }
-        if(keyCtx.remember) await V.kset(u,dek);
-        legacy=null; closeKey(); goReady(u); toast('Data terenkripsi dan tersimpan di akunmu.');
-      } else {
-        const old=envW; envW=keyCtx.w;
-        try{ await pushState(u,snap(),3); }catch(err){ envW=old; keyMsg('Gagal menyimpan. Coba lagi.'); return; }
-        closeKey(); toast('Kode pemulihan baru aktif.');
-      }
-    } finally{ keyBusy(false); }
+  else if(id==='key-fresh'&&keyState==='locked'&&keyEnv){
+    if(!freshArmed){ freshArmed=true; t.textContent='Ketuk sekali lagi untuk mulai tanpa data lama'; keyMsg('Data lama tidak dihapus: tetap disimpan terkunci di akunmu.',true); return; }
+    archive=keyEnv; const u=uidOf(session); closeKey(); adopt(u,null,true);
   }
   else if(id==='set-open') openSet();
   else if(id==='set-close') closeSet();
@@ -1038,19 +1075,22 @@ document.addEventListener('click',async e=>{
     // Impor menimpa: ambil versi terbaru di server dulu agar tidak digabung kembali dengan data lama.
     if(keyState==='ready'){
       try{ const g=await sb.from('user_data').select('data,updated_at').eq('user_id',uidOf(session)).maybeSingle();
-        if(g.data){ remoteVer=g.data.updated_at; if(g.data.data&&g.data.data.e===2) envW=g.data.data.w; } }catch(err){}
+        if(g.data) remoteVer=g.data.updated_at; }catch(err){}
     }
     S=d; touched=true; save(); render(); closeSet(); toast('Data diimpor.');
   }
-  else if(id==='set-chpw') { closeSet(); openKey('change'); }
-  else if(id==='set-newrk') { closeSet(); openKey('newrk'); }
+  else if(id==='set-arsip'&&archive){ closeSet(); keyEnv=archive; openKey('unlock'); }
   else if(id==='set-del'){ $a('set-del-wrap').hidden=false; $a('set-del-in').focus(); }
   else if(id==='set-del-no') $a('set-del-wrap').hidden=true;
   else if(id==='set-del-go'&&sb){
     if($a('set-del-in').value.trim()!=='HAPUS'){ setMsg('Ketik HAPUS dengan huruf besar.'); return; }
     t.disabled=true;
     try{
+      const u=uidOf(session);
+      await J.wipeCloud();   // foto dan rekaman tidak ikut terhapus otomatis
       const r=await sb.rpc('delete_my_account'); if(r.error) throw r.error;
+      await J.wipeLocal(u); setDirty(false);
+      try{ localStorage.removeItem(stashKey(u)); localStorage.removeItem('nebula-curhat-draft:'+u); }catch(e){}
       closeSet(); await sb.auth.signOut({scope:'local'}); toast('Akunmu dan datanya sudah dihapus.');
     }catch(err){ setMsg('Gagal menghapus akun. Coba lagi atau hubungi pengelola.'); }
     t.disabled=false;
@@ -1059,11 +1099,11 @@ document.addEventListener('click',async e=>{
 $a('set-file').addEventListener('change',async e=>{
   const f=e.target.files&&e.target.files[0]; e.target.value=''; if(!f) return;
   try{
-    if(f.size>3000000) throw new Error('besar');
+    if(f.size>6000000) throw new Error('besar');
     const d=cleanImport(JSON.parse(await f.text()));
     pendingImport=d; $a('set-import-go').hidden=false;
     setMsg('File siap: '+d.tx.length+' transaksi, '+d.checks.length+' checklist, '+d.goals.length+' target, '+d.refl.length+' refleksi. Data saat ini akan diganti.',true);
-  }catch(err){ pendingImport=null; $a('set-import-go').hidden=true; setMsg('File tidak valid atau terlalu besar (maks 3 MB).'); }
+  }catch(err){ pendingImport=null; $a('set-import-go').hidden=true; setMsg('File tidak valid atau terlalu besar (maks 6 MB).'); }
 });
 
 /* CAPTCHA (Cloudflare Turnstile), aktif hanya jika CAPTCHA_SITE_KEY diisi di config.js */
@@ -1190,6 +1230,7 @@ document.addEventListener('click',async e=>{
 
 /* ---------- Ikon ---------- */
 const ICONS={
+  heart:'<path d="M12 20s-8-4.9-8-11a4.4 4.4 0 018-2.5A4.4 4.4 0 0120 9c0 6.1-8 11-8 11z"/>',
   tasks:'<rect x="5" y="4" width="14" height="17" rx="3"/><path d="M9 4V3h6v1M9 12l2 2 4-4M9 18h6"/>',
   chat:'<path d="M4 5h16v11H9l-5 4z"/>',
   pen:'<path d="M4 20l1-5L16 4l4 4L9 19zM14 6l4 4"/>',
@@ -1345,6 +1386,7 @@ function vToday(){
   const dn=all.filter(c=>c.done&&tDate(c)===t);
   const sub=esc(dayFull(t))+' · '+(now.length+over.length)+' tugas tersisa'+(dn.length?' · '+dn.length+' selesai':'');
   let h=pageHead(icToday(todayDate().getDate()).replace('width="18" height="18"','width="26" height="26"'),L.today,sub)+demoNote();
+  if(!window.NebulaCurhat.hasEntryToday()) h+='<a class="cu-nudge" href="#curhat"><span aria-hidden="true">🌙</span><div><b>Gimana harimu?</b><small>'+(dn.length?dn.length+' tugas sudah selesai. ':'')+'Ceritakan di Ruang Curhat.</small></div><b>Cerita →</b></a>';
   if(over.length) h+=group(L.overdue,over,{cls:'over',proj:true,right:'<button class="tbtn" type="button" data-act="od-all">Pindahkan ke hari ini</button>'});
   h+=group(L.today,now,{proj:true,add:{key:'today',def:{date:t}}});
   if(!now.length&&!over.length) h+=emptyState('Semua beres untuk hari ini.','Tambahkan tugas, atau lihat apa yang akan datang di '+L.upcoming+'.','');
@@ -1404,6 +1446,7 @@ const ui={open:(function(){ try{ return JSON.parse(localStorage.getItem('nebula-
 function cur(){
   const h=(location.hash||'').replace(/^#\/?/,''), p=h.split('/'), a=p[0];
   if(a==='inbox'||a==='upcoming'||a==='refleksi'||a==='keuangan') return {name:a};
+  if(a==='curhat') return {name:a,id:/^[a-z0-9]+$/.test(p[1]||'')?p[1]:''};
   if(a==='support'&&HAS_SUPPORT) return {name:a};
   if(a==='p'&&p[1]) return {name:'project',id:decodeURIComponent(p[1])};
   if(a==='f'&&p[1]) return {name:'filter',id:decodeURIComponent(p[1])};
@@ -1422,6 +1465,7 @@ function renderNav(){
      nvl('#inbox',ic('inbox',18),L.inbox,nIn||'',r.name==='inbox')+
      nvl('#today',icToday(todayDate().getDate()),L.today,nTd||'',r.name==='today')+
      nvl('#upcoming',ic('upcoming',18),L.upcoming,'',r.name==='upcoming')+
+     nvl('#curhat',ic('heart',18),'Curhat','',r.name==='curhat',' curhat')+
     '</div>'+
     '<div class="ns"><span>'+L.projects+'</span><button class="icon-btn" type="button" data-act="proj-new" aria-label="Project baru" title="Project baru">'+ic('plus',15)+'</button></div>'+
     '<div class="nvl">'+(goals.length?goals.map(g=>{ const n=openTasks(c=>c.proj===g.id).length; return nvl('#p/'+encodeURIComponent(g.id),ic('hash',18),esc(g.title),n||'',r.name==='project'&&r.id===g.id,g.done?' achieved':''); }).join(''):'<span class="nv" style="color:var(--muted);font-size:13px">Belum ada project.</span>')+'</div>'+
@@ -1476,7 +1520,7 @@ function chatHtml(){
 }
 function aiModeText(){
   const lg=!!(sb&&session), lv=ctxLvl();
-  const sent=lv===2?'Teks, tugas, dan catatan refleksimu dikirim ke Google Gemini.':lv===1?'Teks dan tugasmu dikirim ke Google Gemini.':'Hanya teks yang kamu ketik dikirim ke Google Gemini.';
+  const sent=(lv===2?'Teks, tugas, dan catatan refleksimu':lv===1?'Teks dan tugasmu':'Teks yang kamu ketik')+(aiLife()?', plus laporan keuangan dan project,':'')+' dikirim ke Google Gemini.';
   if(ui.aiMode==='ai') return 'Mode: diskusi dengan AI (Google Gemini). '+sent+' Jangan tulis data sensitif.';
   if(ui.aiMode==='local') return lg?'Mode sederhana: AI tidak tersedia'+(ui.aiWhy?' (kode: '+ui.aiWhy+')':'')+'. Aku menjawab dengan aturan lokal dan memecah tugas per koma, "dan", atau baris baru.':'Mode sederhana: masuk untuk berdiskusi dengan AI. Sementara aku menjawab dengan aturan lokal dan memecah tugas per koma, "dan", atau baris baru.';
   return lg?'Tanya saran atau tulis pekerjaan. '+sent:'Tanya saran atau tulis pekerjaan. Masuk untuk berdiskusi dengan AI.';
@@ -1536,32 +1580,40 @@ function ctxText(c){
   c.refl.forEach(r=>L2.push('Refleksi '+r.d+(r.k.length?' ['+r.k.map(k=>FLAGS[k]).join(', ')+']':'')+': '+(r.n||'(tanpa catatan)')));
   return L2.length?L2.join('\n'):'(tidak ada selain pesan yang kamu ketik)';
 }
+const aiLife=()=>{ try{ return localStorage.getItem('nebula-ai-life')==='1'; }catch(e){ return false; } };
+const setAiLife=v=>{ try{ localStorage.setItem('nebula-ai-life',v?'1':'0'); }catch(e){} };
 function ctxCtl(){
   if(!(sb&&session)) return '<p class="ai-note">Masuk untuk berdiskusi dengan AI.</p>';
   const l=ctxLvl(), opts=[[0,'Hanya teks yang kuketik'],[1,'+ tugasku (judul, tanggal, prioritas)'],[2,'+ tugas dan catatan refleksiku']];
-  return '<fieldset class="ctxsel"><legend>Yang boleh dibaca Asisten saat berdiskusi</legend>'+opts.map(o=>'<label class="rad"><input type="radio" name="aictx" value="'+o[0]+'"'+(l===o[0]?' checked':'')+'>'+o[1]+'</label>').join('')+'</fieldset>'+
-   '<details class="ctxprev" data-key="ctxprev"'+(ui.open.ctxprev?' open':'')+'><summary>Lihat yang dikirim</summary><pre>'+esc(ctxText(buildCtx(l)))+'</pre></details>'+
-   '<p class="ai-note">Lewat server NEBULA ke Google Gemini, tidak disimpan NEBULA, tanpa data keuangan. Bergantung paket API yang dipakai pengelola, Google dapat memakai teks ini untuk mengembangkan produknya dan peninjau manusia dapat membacanya.</p>';
+  return '<fieldset class="ctxsel"><legend>Yang boleh dibaca Asisten saat berdiskusi</legend>'+opts.map(o=>'<label class="rad"><input type="radio" name="aictx" value="'+o[0]+'"'+(l===o[0]?' checked':'')+'>'+o[1]+'</label>').join('')+'<label class="rad"><input type="checkbox" id="ai-life"'+(aiLife()?' checked':'')+'>+ laporan keuangan dan project</label></fieldset>'+
+   '<details class="ctxprev" data-key="ctxprev"'+(ui.open.ctxprev?' open':'')+'><summary>Lihat yang dikirim</summary><pre>'+esc(ctxText(buildCtx(l))+(aiLife()?'\n\n'+lifeReport({fin:true,proj:true}):''))+'</pre></details>'+
+   '<p class="ai-note">Lewat server NEBULA ke Google Gemini, tidak disimpan NEBULA'+(aiLife()?'':', tanpa data keuangan')+'. Bergantung paket API yang dipakai pengelola, Google dapat memakai teks ini untuk mengembangkan produknya dan peninjau manusia dapat membacanya.</p>';
 }
-async function assist(mode,messages,level){
+async function callAssistant(body){
   if(!(sb&&session)) throw new Error('belum_masuk');
   const cur=await sb.auth.getSession(), tok=cur&&cur.data&&cur.data.session?cur.data.session.access_token:null;
   if(!tok) throw new Error('sesi_tidak_ada');
   const ac=new AbortController(), to=setTimeout(()=>ac.abort(),15000); let r;
-  try{ r=await fetch('/.netlify/functions/assistant',{method:'POST',headers:{'Content-Type':'application/json','Authorization':'Bearer '+tok},body:JSON.stringify({mode:mode,today:todayStr(),messages:messages,context:buildCtx(level)}),signal:ac.signal}); }
+  try{ r=await fetch('/.netlify/functions/assistant',{method:'POST',headers:{'Content-Type':'application/json','Authorization':'Bearer '+tok},body:JSON.stringify(body),signal:ac.signal}); }
   catch(e){ throw new Error(e&&e.name==='AbortError'?'timeout_15_detik':'jaringan'); }
   finally{ clearTimeout(to); }
   if(r.status===429){ const er=new Error('kuota_harian'); er.quota=true; throw er; }
   if(!r.ok){ let j=null; try{ j=await r.json(); }catch(e){} throw new Error((j&&typeof j.error==='string'&&/^[a-z_]{3,30}$/.test(j.error))?j.error:'http_'+r.status); }
   let j; try{ j=await r.json(); }catch(e){ throw new Error('format_tidak_valid'); }
   if(!j||typeof j.reply!=='string'||!j.reply.trim()) throw new Error('format_tidak_valid');
-  const tasks=(Array.isArray(j.tasks)?j.tasks:[]).filter(x=>x&&typeof x.title==='string'&&x.title.trim()).slice(0,5).map(x=>({
-    title:x.title.trim().slice(0,90),
-    deadline:(typeof x.date==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(x.date))?x.date:'',
-    time:(typeof x.time==='string'&&/^([01]\d|2[0-3]):[0-5]\d$/.test(x.time))?x.time:'',
-    pri:(x.pri===1||x.pri===2||x.pri===3)?x.pri:0
-  }));
-  return {reply:j.reply.trim().slice(0,1500),tasks:tasks};
+  return j;
+}
+const cleanAiTasks=list=>(Array.isArray(list)?list:[]).filter(x=>x&&typeof x.title==='string'&&x.title.trim()).slice(0,5).map(x=>({
+  title:x.title.trim().slice(0,90),
+  deadline:(typeof x.date==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(x.date))?x.date:'',
+  time:(typeof x.time==='string'&&/^([01]\d|2[0-3]):[0-5]\d$/.test(x.time))?x.time:'',
+  pri:(x.pri===1||x.pri===2||x.pri===3)?x.pri:0
+}));
+async function assist(mode,messages,level){
+  const body={mode:mode,today:todayStr(),messages:messages,context:buildCtx(level)};
+  if(mode==='chat'&&aiLife()) body.report=lifeReport({fin:true,proj:true});
+  const j=await callAssistant(body);
+  return {reply:j.reply.trim().slice(0,1500),tasks:cleanAiTasks(j.tasks)};
 }
 function chatHist(){
   return ui.chat.slice(1).filter(m=>m.text).slice(-8).map(m=>({role:m.role==='me'?'user':'model',text:String(m.text).slice(0,500)}));
@@ -1782,7 +1834,7 @@ function trendSvg(data){
 }
 /* ---------- Pie: porsi kategori ---------- */
 /* Warna mengikuti kategori (bukan peringkat). Urutan = slot 3..8 palet tervalidasi; biru/oranye sengaja dilewati karena sudah berarti Pemasukan/Pengeluaran di grafik tren. */
-const PIE_COL={'Makan & minum':'#1baf7a','Transport':'#eda100','Tempat tinggal':'#e87ba4','Kuliah & buku':'#008300','Hiburan':'#6250d6','Kesehatan & olahraga':'#e34948',
+const PIE_COL={'Jajan':'#8c5a2b','Makan & minum':'#1baf7a','Transport':'#eda100','Tempat tinggal':'#e87ba4','Kuliah & buku':'#008300','Hiburan':'#6250d6','Kesehatan & olahraga':'#e34948',
   'Kiriman orang tua':'#1baf7a','Beasiswa':'#eda100','Kerja paruh waktu':'#e87ba4'};
 const PIE_OTHER='#8f8d86';
 function catShares(tx,key,type){
@@ -1844,14 +1896,78 @@ function vKeuangan(){
    '<details><summary>Lihat sebagai tabel</summary><div class="tablewrap"><table><thead><tr><th>Bulan</th><th class="num">Pemasukan</th><th class="num">Pengeluaran</th><th class="num">Saldo</th></tr></thead><tbody>'+tr.map(d=>'<tr><td>'+esc(monthLabel(d.key))+'</td><td class="num">'+rp(d.income)+'</td><td class="num">'+rp(d.expense)+'</td><td class="num">'+rp(d.income-d.expense)+'</td></tr>').join('')+'</tbody></table></div></details></div></div>'+
   '<div class="card"><div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:8px">'+h2b('Riwayat transaksi','tasks','lilac',true)+'<button class="btn ghost small" type="button" data-act="copy-csv">'+ic('copy',15)+'Salin CSV bulan ini</button></div>'+
    '<div id="csvbox"></div>'+
-   (list.length?'<div class="tablewrap"><table><thead><tr><th>Tanggal</th><th>Kategori</th><th>Catatan</th><th class="num">Jumlah</th><th><span style="position:absolute;left:-9999px">Aksi</span></th></tr></thead><tbody>'+list.map(x=>'<tr><td>'+esc(dayLabel(x.date))+'</td><td>'+esc(x.cat)+'</td><td class="muted">'+esc(x.note||'')+'</td><td class="num '+(x.type==='in'?'inc':'exp')+'" style="font-weight:700">'+(x.type==='in'?'+':'-')+rp(x.amount).replace('-','')+'</td><td><button class="icon-btn" type="button" data-act="del-tx" data-id="'+esc(x.id)+'" aria-label="Hapus transaksi">'+ic('trash',16)+'</button></td></tr>').join('')+'</tbody></table></div>':'<p class="empty">Belum ada transaksi di bulan ini.</p>')+'</div></div>';
+   (list.length?'<div class="tablewrap"><table><thead><tr><th>Kategori</th><th>Catatan</th><th class="num">Jumlah</th><th><span style="position:absolute;left:-9999px">Aksi</span></th></tr></thead><tbody>'+list.map((x,i)=>(i===0||list[i-1].date!==x.date?'<tr class="dayrow"><th colspan="2">'+esc(dayFull(x.date))+'</th><th class="num" title="Total pengeluaran hari itu">Keluar '+rp(dayFacts(x.date).spend)+'</th><th></th></tr>':'')+'<tr><td>'+esc(x.cat)+'</td><td class="muted">'+esc(x.note||'')+'</td><td class="num '+(x.type==='in'?'inc':'exp')+'" style="font-weight:700">'+(x.type==='in'?'+':'-')+rp(x.amount).replace('-','')+'</td><td class="rowact"><button class="icon-btn" type="button" data-act="edit-tx" data-id="'+esc(x.id)+'" aria-label="Ubah transaksi '+esc(x.cat)+' '+rp(x.amount)+'" title="Ubah">'+ic('pen',16)+'</button><button class="icon-btn" type="button" data-act="del-tx" data-id="'+esc(x.id)+'" aria-label="Hapus transaksi">'+ic('trash',16)+'</button></td></tr>').join('')+'</tbody></table></div>':'<p class="empty">Belum ada transaksi di bulan ini.</p>')+'</div></div>';
 }
+
+/* ---------- Laporan lintas fitur (dibaca Curhat dan Asisten) ---------- */
+const sumAmt=a=>a.reduce((n,x)=>n+(Number(x.amount)||0),0);
+function dayFacts(d){
+  const ts=live().filter(c=>tDate(c)===d), out=S.tx.filter(x=>x.date===d&&x.type==='out');
+  return {done:ts.filter(c=>c.done).length,total:ts.length,spend:sumAmt(out),jajan:sumAmt(out.filter(x=>x.cat==='Jajan'))};
+}
+const jajanMonth=key=>sumAmt(S.tx.filter(x=>x.type==='out'&&x.cat==='Jajan'&&monthKey(x.date)===(key||monthKey(todayStr()))));
+const activeProjects=()=>S.goals.filter(g=>!g.done).sort((a,b)=>String(a.due).localeCompare(String(b.due)));
+function finReport(){
+  const t=todayStr(), k=monthKey(t), pk=shiftMonth(k,-1), s=summarize(S.tx,k), p=summarize(S.tx,pk), from=ymd(addDays(todayDate(),-6));
+  const week=S.tx.filter(x=>x.type==='out'&&x.date>=from&&x.date<=t), td=dayFacts(t);
+  const L2=['KEUANGAN',
+    'Bulan ini ('+monthLabel(k)+'): pemasukan '+rp(s.income)+', pengeluaran '+rp(s.expense)+', saldo '+rp(s.balance)+'.',
+    'Per kategori bulan ini: '+(s.byCat.map(c=>c.cat+' '+rp(c.amount)).join('; ')||'belum ada')+'.',
+    'Bulan lalu: pemasukan '+rp(p.income)+', pengeluaran '+rp(p.expense)+', jajan '+rp(jajanMonth(pk))+'.',
+    'Hari ini keluar '+rp(td.spend)+' (jajan '+rp(td.jajan)+'). 7 hari terakhir keluar '+rp(sumAmt(week))+' (jajan '+rp(sumAmt(week.filter(x=>x.cat==='Jajan')))+').'];
+  const last=S.tx.filter(x=>x.date<=t).sort((a,b)=>b.date.localeCompare(a.date)).slice(0,10);
+  if(last.length) L2.push('Transaksi terbaru: '+last.map(x=>x.date+' '+(x.type==='in'?'masuk':'keluar')+' '+x.cat+' '+rp(x.amount)+(x.note?' ('+String(x.note).slice(0,40)+')':'')).join('; ')+'.');
+  return L2.join('\n');
+}
+function prodReport(){
+  const t=todayStr(), from=ymd(addDays(todayDate(),-6)), all=live();
+  const td=all.filter(c=>tDate(c)===t), over=openTasks(c=>{ const d=tDate(c); return d&&d<t; }), wk=all.filter(c=>{ const d=tDate(c); return d&&d>=from&&d<=t; });
+  const names=a=>a.slice(0,8).map(c=>String(c.title).slice(0,70)).join('; ')||'-';
+  const L2=['PRODUKTIVITAS',
+    'Hari ini: '+td.filter(c=>c.done).length+' dari '+td.length+' tugas selesai. Selesai: '+names(td.filter(c=>c.done))+'. Belum: '+names(td.filter(c=>!c.done))+'.',
+    'Terlambat: '+over.length+' ('+names(over)+').',
+    '7 hari terakhir: '+wk.filter(c=>c.done).length+' dari '+wk.length+' tugas selesai. Refleksi beruntun: '+streak(S.refl,t)+' hari.'];
+  S.refl.slice().sort((a,b)=>b.date.localeCompare(a.date)).slice(0,3).forEach(r=>L2.push('Refleksi '+r.date+((r.checkin||[]).length?' ['+r.checkin.map(k=>FLAGS[k]||k).join(', ')+']':'')+': '+(String(r.hambatan||'').slice(0,200)||'(tanpa catatan)')));
+  const moods=window.NebulaCurhat.recentMoods(); if(moods.length) L2.push('Suasana hati dari Curhat: '+moods.join('; ')+'.');
+  return L2.join('\n');
+}
+function projReport(){
+  const t=todayStr(), gs=activeProjects().slice(0,8);
+  return ['PROJECT'].concat(gs.length?gs.map(g=>{
+    const open=openTasks(c=>c.proj===g.id);
+    return '- '+g.title+' ('+(g.term==='long'?'jangka panjang':'jangka pendek')+', tenggat '+g.due+', '+goalInfo(g,t).txt.toLowerCase()+', progres '+projPct(g)+'%). Tugas terbuka: '+(open.slice(0,5).map(c=>String(c.title).slice(0,60)).join('; ')||'-');
+  }):['Tidak ada project aktif.']).join('\n');
+}
+function lifeReport(p){
+  const out=[]; if(p.fin) out.push(finReport()); if(p.prod) out.push(prodReport()); if(p.proj) out.push(projReport());
+  if(out.length&&S.demo) out.unshift('PERHATIAN: angka dan tugas di bawah adalah data contoh, bukan data asli pengguna.');
+  return out.join('\n\n');
+}
+/* Jawaban singkat tanpa AI, dihitung di perangkat. */
+function localAnswer(kind){
+  const t=todayStr(), k=monthKey(t);
+  if(kind==='fin'){ const s=summarize(S.tx,k); return 'Bulan ini pengeluaranmu '+rp(s.expense)+', pemasukan '+rp(s.income)+'. Jajan '+rp(jajanMonth())+(s.expense?' ('+Math.round(jajanMonth()/s.expense*100)+'% dari pengeluaran)':'')+'. Ada pengeluaran yang kamu sesali, atau yang memang bikin senang?'; }
+  if(kind==='proj'){ const g=activeProjects(); return g.length?'Project terdekat: '+g.slice(0,3).map(x=>x.title+' ('+goalInfo(x,t).txt.toLowerCase()+', '+projPct(x)+'%)').join('; ')+'. Mana yang paling mengganjal?':'Belum ada project aktif.'; }
+  const f=dayFacts(t), ov=openTasks(c=>{ const d=tDate(c); return d&&d<t; }).length;
+  return 'Hari ini '+f.done+' dari '+f.total+' tugas selesai'+(ov?', dan '+ov+' tugas terlambat':'')+'. Tidak apa-apa kalau belum semua. Satu yang mana yang mau didahulukan?';
+}
+async function askAI(messages,story,report){
+  const j=await callAssistant({mode:'curhat',today:todayStr(),messages:messages,story:story,report:report});
+  return {reply:j.reply.trim().slice(0,3000),tasks:cleanAiTasks(j.tasks).slice(0,3)};
+}
+window.NebulaCurhat.init({
+  J:window.NebulaJournal, esc:esc, todayStr:todayStr, ymd:ymd, addDays:addDays, parseYmd:parseYmd, rp:rp,
+  dayFull:s=>dayFull(s), toast:m=>toast(m), render:()=>render(), signedIn:()=>!!(sb&&session), openAuth:()=>openAuth('in'),
+  dayFacts:dayFacts, jajanMonth:()=>jajanMonth(), activeProjects:activeProjects, report:lifeReport, localAnswer:localAnswer, askAI:askAI,
+  addTasks:list=>pushTasks(list,''), mainData:()=>serial(), isOpen:k=>!!ui.open[k],
+  download:(name,blob)=>{ const a=document.createElement('a'), url=URL.createObjectURL(blob); a.href=url; a.download=name; document.body.appendChild(a); a.click(); a.remove(); setTimeout(()=>URL.revokeObjectURL(url),60000); }
+});
 
 /* ---------- Render & event ---------- */
 /* ---------- Render ---------- */
 const $v=id=>document.getElementById(id);
 function updTop(r){
-  const names={today:L.today,inbox:L.inbox,upcoming:L.upcoming,refleksi:'Refleksi',keuangan:'Keuangan',support:'Support'};
+  const names={curhat:'Curhat',today:L.today,inbox:L.inbox,upcoming:L.upcoming,refleksi:'Refleksi',keuangan:'Keuangan',support:'Support'};
   let n=names[r.name]||'';
   if(r.name==='project'){ const g=S.goals.find(x=>x.id===r.id); n=g?g.title:L.projects; }
   if(r.name==='filter'){ const f=FILTERS.find(x=>x[0]===r.id); n=f?f[1]:L.filters; }
@@ -1860,9 +1976,13 @@ function updTop(r){
 function render(){
   renderNav();
   const r=cur(), v=$v('view');
-  v.innerHTML = r.name==='inbox'?vInbox():r.name==='upcoming'?vUpcoming():r.name==='project'?vProject(r.id):r.name==='filter'?vFilter(r.id):r.name==='support'?vSupport():r.name==='refleksi'?vRefleksi():r.name==='keuangan'?vKeuangan():vToday();
+  const ae=document.activeElement, keep=ae&&ae.id&&v.contains(ae)?{id:ae.id,a:ae.selectionStart,b:ae.selectionEnd,y:ae.scrollTop}:null;
+  v.innerHTML = r.name==='curhat'?window.NebulaCurhat.view(r.id):r.name==='inbox'?vInbox():r.name==='upcoming'?vUpcoming():r.name==='project'?vProject(r.id):r.name==='filter'?vFilter(r.id):r.name==='support'?vSupport():r.name==='refleksi'?vRefleksi():r.name==='keuangan'?vKeuangan():vToday();
   document.title='NEBULA';
   updTop(r);
+  if(keep){ const el=$v(keep.id); if(el){ el.focus({preventScroll:true}); el.scrollTop=keep.y; try{ el.setSelectionRange(keep.a,keep.b); }catch(e){} } }
+  $v('fab').style.display=r.name==='curhat'?'none':'';
+  if(r.name==='curhat') window.NebulaCurhat.after();
   if(ui.add&&ui.add.focus){ const i=$v('ta-title'); if(i){ i.focus(); const n=i.value.length; try{ i.setSelectionRange(n,n); }catch(e){} } ui.add.focus=false; }
   if(ui.ai) renderAi();
   if(ui.dlg&&ui.dlg.mode==='edit'&&!dObj()) closeDlg();
@@ -1985,6 +2105,15 @@ document.addEventListener('click',async e=>{
     document.getElementById('tx-cat').innerHTML=catOptions(ui.txType);
   }
   else if(act==='del-tx'){ const i=S.tx.findIndex(t=>t.id===el.dataset.id); if(i>=0){ const gone=S.tx.splice(i,1)[0]; save(); render(); toast('Transaksi dihapus.',()=>{ S.tx.push(gone); save(); render(); }); } }
+  else if(act==='edit-tx'){
+    const x=S.tx.find(t=>t.id===el.dataset.id); if(!x) return;
+    ui.txEdit=x.id;
+    $v('te-type').value=x.type; $v('te-cat').innerHTML=catOptions(x.type);
+    if(!Array.from($v('te-cat').options).some(o=>o.value===x.cat)) $v('te-cat').insertAdjacentHTML('beforeend','<option>'+esc(x.cat)+'</option>');
+    $v('te-cat').value=x.cat; $v('te-amount').value=Number(x.amount).toLocaleString('id-ID'); $v('te-date').value=x.date; $v('te-note').value=x.note||''; $v('te-msg').textContent='';
+    $v('txmodal').hidden=false; $v('te-amount').focus();
+  }
+  else if(act==='te-close') $v('txmodal').hidden=true;
   else if(act==='undo'){ if(undo){ undo(); undo=null; document.getElementById('toast').classList.remove('show'); } }
   else if(act==='copy-csv'){
     const rows=S.tx.filter(x=>monthKey(x.date)===ui.month).sort((a,b)=>a.date.localeCompare(b.date));
@@ -2007,7 +2136,7 @@ document.addEventListener('change',e=>{ if(e.target.id==='sp-topic') updSp(); if
 document.addEventListener('input',e=>{
   if(e.target.id==='sp-msg') updSp();
   if(e.target.dataset&&e.target.dataset.goal){ const g=S.goals.find(x=>x.id===e.target.dataset.goal); if(g){ g.progress=+e.target.value; const l=e.target.parentNode.querySelector('.gpct'); if(l) l.textContent=g.progress+'%'; save(); } }
-  if(e.target.id==='tx-amount'){ const n=parseAmount(e.target.value); e.target.value=n?n.toLocaleString('id-ID'):''; }
+  if(e.target.id==='tx-amount'||e.target.id==='te-amount'){ const n=parseAmount(e.target.value); e.target.value=n?n.toLocaleString('id-ID'):''; }
   if(e.target.id==='rf-selesai') ui.draft.selesai=e.target.value;
   if(e.target.id==='rf-belum') ui.draft.belum=e.target.value;
   if(e.target.id==='rf-hambatan') ui.draft.hambatan=e.target.value;
@@ -2038,6 +2167,17 @@ document.addEventListener('submit',async e=>{
     ui.month = monthKey(date)<=monthKey(todayStr()) ? monthKey(date) : ui.month;
     save(); render();
     const m2=document.getElementById('tx-msg'); if(m2){ m2.className='msgline'; m2.textContent=(ui.txType==='in'?'Pemasukan ':'Pengeluaran ')+rp(amount)+' tersimpan.'; }
+  }
+  else if(kind==='txedit'){
+    const x=S.tx.find(t=>t.id===ui.txEdit); if(!x){ $v('txmodal').hidden=true; toast('Transaksi sudah tidak ada.'); return; }
+    const amount=parseAmount($v('te-amount').value), date=$v('te-date').value;
+    if(amount<=0){ $v('te-msg').textContent='Isi nominal lebih dari 0.'; return; }
+    if(!/^\d{4}-\d{2}-\d{2}$/.test(date)){ $v('te-msg').textContent='Pilih tanggal transaksi.'; return; }
+    const before=Object.assign({},x);
+    Object.assign(x,{type:$v('te-type').value,cat:$v('te-cat').value,amount:amount,date:date,note:$v('te-note').value.trim(),upd:Date.now()});
+    if(monthKey(date)<=monthKey(todayStr())) ui.month=monthKey(date);
+    $v('txmodal').hidden=true; save(); render();
+    toast('Transaksi diperbarui.',()=>{ const y=S.tx.find(t=>t.id===before.id); if(y){ Object.assign(y,before,{upd:Date.now()}); save(); render(); } });
   }
   else if(kind==='refl'){
     const date=todayStr(), cs=S.checks.filter(c=>c.date===date&&c.title.trim()), entry={date:date,selesai:cs.filter(c=>c.done).map(c=>c.title).join('; '),belum:cs.filter(c=>!c.done).map(c=>c.title).join('; '),hambatan:ui.draft.hambatan.trim(),checkin:ui.checkin.slice()};
@@ -2185,6 +2325,8 @@ document.addEventListener('input',e=>{
 });
 document.addEventListener('change',e=>{
   const t=e.target, id=t.id;
+  if(id==='te-type'){ $v('te-cat').innerHTML=catOptions(t.value); return; }
+  if(t.id==='ai-life'){ setAiLife(t.checked); const k=$v('aictx'); if(k) k.innerHTML=ctxCtl(); return; }
   if(t.name==='aictx'){ setCtxLvl(+t.value); const k=$v('aictx'); if(k) k.innerHTML=ctxCtl(); const am=$v('aimode'); if(am) am.textContent=aiModeText(); const f=k&&k.querySelector('input:checked'); if(f) f.focus(); }
   else if(id==='td-proj'&&ui.dlg) dSet('proj',t.value);
   else if(id==='td-date'&&ui.dlg) dSet('date',t.value);
@@ -2193,7 +2335,7 @@ document.addEventListener('change',e=>{
 });
 document.addEventListener('focusout',e=>{ const t=e.target; if(t&&t.id==='td-title'&&ui.dlg&&ui.dlg.mode==='edit'){ const o=dObj(); if(o&&!t.value.trim()) t.value=o.title; } });
 function trapTab(e){
-  const m=!$v('tmodal').hidden?$v('tmodal'):!$v('pmodal').hidden?$v('pmodal'):null; if(!m) return;
+  const m=!$v('tmodal').hidden?$v('tmodal'):!$v('pmodal').hidden?$v('pmodal'):!$v('txmodal').hidden?$v('txmodal'):null; if(!m) return;
   const f=Array.prototype.slice.call(m.querySelectorAll('button,input,select,textarea,a[href]')).filter(x=>!x.disabled&&!x.hidden&&x.offsetParent!==null);
   if(!f.length) return; const a=f[0], z=f[f.length-1];
   if(e.shiftKey&&document.activeElement===a){ e.preventDefault(); z.focus(); } else if(!e.shiftKey&&document.activeElement===z){ e.preventDefault(); a.focus(); }
@@ -2204,6 +2346,7 @@ document.addEventListener('keydown',e=>{
     if(document.getElementById('pop')){ closePop(); const o=popOpener; if(o&&o.isConnected) o.focus(); else if(ui.add){ const i=$v('ta-title'); if(i) i.focus(); } return; }
     if(!$v('tmodal').hidden){ closeDlg(); return; }
     if(!$v('pmodal').hidden){ $v('pmodal').hidden=true; return; }
+    if(!$v('txmodal').hidden){ $v('txmodal').hidden=true; return; }
     if(ui.add&&t.closest&&t.closest('.tform')){ ui.add=null; render(); return; }
     if(ui.ai&&isMobile()){ ui.ai=false; applyAi(); return; }
     if(appEl().classList.contains('drawer')) drawer(false);
