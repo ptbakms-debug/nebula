@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NEBULA: buat kunci notifikasi</title>
+<style>
+body{font-family:system-ui,sans-serif;max-width:720px;margin:24px auto;padding:0 16px;line-height:1.5}
+pre{background:#f4f2ee;border:1px solid #ddd;border-radius:8px;padding:12px;white-space:pre-wrap;word-break:break-all;user-select:all}
+button{font:inherit;padding:10px 18px;border-radius:8px;border:0;background:#6551C4;color:#fff;cursor:pointer}
+</style>
+</head>
+<body>
+<h1>Kunci notifikasi NEBULA</h1>
+<p>Buka file ini di komputermu (klik dua kali), tekan tombol <strong>sekali</strong>, lalu salin hasilnya. Kunci dibuat di browser ini dan tidak dikirim ke mana pun.
+Jangan unggah hasilnya ke GitHub dan jangan bagikan ke siapa pun.</p>
+<button type="button" id="go">Buat kunci</button>
+<div id="out" hidden>
+  <h2>1. Netlify &rarr; Environment variables</h2>
+  <p>VAPID_PUBLIC_KEY</p><pre id="pub"></pre>
+  <p>VAPID_PRIVATE_KEY (rahasia)</p><pre id="priv"></pre>
+  <p>PUSH_SERVER_SECRET (rahasia)</p><pre id="sec"></pre>
+  <p>VAPID_SUBJECT: isi <code>mailto:</code> diikuti emailmu.</p>
+  <h2>2. Supabase &rarr; SQL Editor (setelah push.sql)</h2>
+  <pre id="sql"></pre>
+  <p>Nilai di Netlify dan perintah SQL ini harus berasal dari sekali tekan yang sama. Bila halaman ditutup sebelum selesai, buat ulang dan ganti semuanya.</p>
+</div>
+<p id="err" role="alert"></p>
+<script>
+const b64u=b=>btoa(String.fromCharCode.apply(null,new Uint8Array(b))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
+document.getElementById('go').addEventListener('click',async e=>{
+  try{
+    const k=await crypto.subtle.generateKey({name:'ECDSA',namedCurve:'P-256'},true,['sign','verify']);
+    const pub=b64u(await crypto.subtle.exportKey('raw',k.publicKey));
+    const priv=(await crypto.subtle.exportKey('jwk',k.privateKey)).d;
+    const secret=b64u(crypto.getRandomValues(new Uint8Array(32)));
+    const set=(id,v)=>{ document.getElementById(id).textContent=v; };
+    set('pub',pub); set('priv',priv); set('sec',secret);
+    set('sql',"insert into public.push_server (secret_hash)\nvalues (encode(sha256(convert_to('"+secret+"','UTF8')),'hex'))\non conflict (id) do update set secret_hash = excluded.secret_hash;");
+    document.getElementById('out').hidden=false; e.target.disabled=true;
+  }catch(err){ document.getElementById('err').textContent='Browser ini tidak bisa membuat kunci. Coba Chrome atau Firefox versi terbaru.'; }
+});
+</script>
+</body>
+</html>
